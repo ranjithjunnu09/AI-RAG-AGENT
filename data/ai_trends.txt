@@ -1,0 +1,7 @@
+Artificial Intelligence (AI) refers to computer systems capable of performing tasks that normally require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.
+
+AI is divided into two broad categories: narrow AI (focused on specific tasks, like chatbots and image classifiers) and general AI (which would possess human-like intelligence, still a research goal).
+
+Applications of AI include autonomous vehicles, medical diagnosis, financial forecasting, customer support, and robotics. Machine Learning (ML) and Deep Learning (DL) are subfields of AI that allow systems to learn patterns from data.
+
+While AI promises efficiency and innovation, it also raises ethical concerns about bias, privacy, and employment. Responsible AI aims to balance progress with fairness and transparency.
